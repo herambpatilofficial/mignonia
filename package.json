@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "deploy": "npm run build && node scripts/deploy-pages.mjs",
     "start": "npx --yes serve@14 out",
     "typecheck": "tsc --noEmit"
   },

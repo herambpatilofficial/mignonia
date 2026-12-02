@@ -38,16 +38,26 @@ npm start
 
 ## GitHub Pages
 
-The site deploys automatically from `main` through
-`.github/workflows/deploy.yml` to the custom domain **mignonia.com**.
+The site is published to the **`gh-pages`** branch and served at
+**mignonia.com**. Source lives on `main`; `npm run deploy` builds the static
+export and force-pushes `out/` to `gh-pages`.
 
 Repository: [herambpatilofficial/mignonia](https://github.com/herambpatilofficial/mignonia)
+
+### Deploying changes
+
+```bash
+npm run deploy
+```
+
+This copies `public/CNAME` and `public/.nojekyll` into the branch, then updates
+GitHub Pages. No local build artifacts are committed to `main`.
 
 ### One-time Pages setup
 
 1. In the repository, open **Settings → Pages** and set **Source** to
-   **GitHub Actions**.
-2. Set the custom domain to `mignonia.com` (the artifact also includes
+   **Deploy from a branch** → `gh-pages` → `/ (root)`.
+2. Set the custom domain to `mignonia.com` (already present via
    `public/CNAME`).
 3. After DNS resolves and GitHub issues the certificate, enable
    **Enforce HTTPS**.
@@ -110,9 +120,8 @@ public/
   CNAME             GitHub Pages custom domain
   .nojekyll         disable Jekyll on GitHub Pages
   Satoshi-FFL.txt   font license
-.github/
-  workflows/
-    deploy.yml      build + deploy to GitHub Pages
+scripts/
+  deploy-pages.mjs  build output -> gh-pages branch
 ```
 
 ## Design notes
