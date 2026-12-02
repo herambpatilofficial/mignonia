@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://mignonia.com
+Sitemap: https://mignonia.com/sitemap.xml

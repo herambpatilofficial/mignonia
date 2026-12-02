@@ -1,0 +1,4 @@
+:HL["/_next/static/chunks/18chy-pnd5czu.css","style"]
+:HL["/_next/static/media/Satoshi_Variable-s.p.2ta4m073o532p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"E7lpnj7UTJjH8dcAGHd2b","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
